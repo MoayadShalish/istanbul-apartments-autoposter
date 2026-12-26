@@ -64,8 +64,19 @@ In **Settings → Secrets and variables → Actions → Variables**:
 - `CITY_FILTER`: e.g. `Beyoğlu,Şişli,Beşiktaş`
 - `PLATFORMS`: `instagram,facebook`
 
-### Step 5: Test Locally
+### Step 5: Test & Go Live (Right in GitHub — No Local Setup Needed)
+1. Open your repository's **Actions** tab on GitHub (`github.com/MoayadShalish/istanbul-apartments-autoposter/actions`).
+2. Click **Auto-Post Istanbul Apartments (4x Daily)** in the left sidebar.
+3. Click **Run workflow** (on the right):
+   - **Safe preview test:** Leave **Preview post and process images without publishing (`dry_run`)** checked (`true`) and click **Run workflow**. Click the run after ~30 seconds to view the generated Arabic caption and processed images in the logs.
+   - **Publish a real test post:** Click **Run workflow** again, **uncheck** `dry_run` (`false`), and click **Run workflow** — it will publish immediately to your Facebook Page and Instagram!
+4. Once verified, you don't need to touch anything — GitHub Actions will automatically post **4 times daily** (9:30 AM, 1:00 PM, 6:00 PM, and 10:00 PM Türkiye time).
+
+### Optional: Run on Your Own Computer (Terminal / PowerShell)
+Only needed if you want to test on your own PC instead of GitHub:
 ```bash
+git clone https://github.com/MoayadShalish/istanbul-apartments-autoposter.git
+cd istanbul-apartments-autoposter
 pip install -r requirements.txt
 python3 main.py --dry-run
 ```
