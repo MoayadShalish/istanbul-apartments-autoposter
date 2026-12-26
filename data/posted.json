@@ -1,1 +1,21 @@
-{}
+{
+  "6946ad14c2d149373ad8f250": {
+    "title": "استوديو عصري مع شرفة في بيوغلو",
+    "city": "Beyoğlu",
+    "price": 60,
+    "image_count": 20,
+    "last_posted_at": "2026-12-26T09:54:33.263936+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1067167969761453",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18105084695079311",
+        "photo_count": 20
+      }
+    }
+  }
+}
