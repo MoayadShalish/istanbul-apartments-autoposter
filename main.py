@@ -102,12 +102,12 @@ def prepare_next_post(
         print("All apartments have been posted and cycling is disabled.")
         return None
 
-    # Fetch full gallery (up to 20 images) from the listing's detail page
+    # Fetch extra gallery candidates so up to `max_images` clean photos remain after filtering branded cards
     gallery_urls: list[str] = []
     detail_url = apt.get("source_detail_url")
     if detail_url:
         try:
-            gallery_urls = scrape_gallery_images(detail_url, max_images=max_images)
+            gallery_urls = scrape_gallery_images(detail_url, max_images=max_images + 10)
         except Exception as exc:
             print(f"Warning: detail gallery scrape failed ({exc}); falling back to cover photo.")
     if not gallery_urls:

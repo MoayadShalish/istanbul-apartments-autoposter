@@ -41,8 +41,11 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
-      - name: Install Pillow for aspect-ratio processing
-        run: pip install -r requirements.txt
+      - name: Install Pillow & Tesseract OCR (free branded-card filter)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr
+          pip install -r requirements.txt
 
       - name: Phase 1 — Scrape & prepare up to 20 aspect-ratio-normalized photos
         env:
