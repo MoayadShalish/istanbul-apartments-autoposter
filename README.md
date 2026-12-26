@@ -29,14 +29,25 @@
 - Keep this GitHub repository **Public** so Instagram's servers can fetch the cropped JPEGs from `raw.githubusercontent.com` for free (GitHub Secrets are always encrypted and never exposed).
 
 ### Step 2: Create a Free Meta App & Get Credentials
-1. Go to [Meta for Developers](https://developers.facebook.com/apps/) → **Create App** → **Other** → **Business**.
-2. Open **Graph API Explorer** (`developers.facebook.com/tools/explorer/`):
-   - Select your app and click **Generate Access Token** with permissions:
-     `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`, `instagram_content_publish`.
-3. Run `GET me/accounts?fields=id,name,access_token,instagram_business_account`:
+1. Go to [Meta for Developers](https://developers.facebook.com/apps/) → **Create App**:
+   - Choose **Manage everything on your Page** (or **Other → Business**).
+   - *(Important: Do **not** choose "Consumer" — Page & Instagram publishing permissions are only available on Business apps.)*
+2. Enable the permissions inside your App Dashboard **before** opening Graph API Explorer:
+   - In the left sidebar, click **Use cases** → **Customize** on **Manage everything on your Page** (or **Add Product → Facebook Login for Business / Instagram**).
+   - Click **Add** next to:
+     - `pages_show_list`
+     - `pages_read_engagement`
+     - `pages_manage_posts`
+     - `instagram_basic`
+     - `instagram_content_publish`
+3. Open **Graph API Explorer** (`developers.facebook.com/tools/explorer/`):
+   - In the right sidebar under **Meta App**, select **your app** (not the default Graph API Explorer app).
+   - Under **Permissions → Add a Permission**, select the 5 permissions above (`pages_manage_posts` is under **Events Groups Pages**).
+   - Click **Generate Access Token** and approve access to your Facebook Page and linked Instagram account.
+4. Run `GET me/accounts?fields=id,name,access_token,instagram_business_account`:
    - `id` → **`FB_PAGE_ID`**
    - `instagram_business_account.id` → **`IG_USER_ID`**
-4. Exchange your short-lived user token for a 60-day token, then call `GET me/accounts?access_token=LONG_LIVED_USER_TOKEN` — the returned Page `access_token` **never expires** → save it as **`META_ACCESS_TOKEN`**.
+5. Exchange your short-lived user token for a 60-day token, then call `GET me/accounts?access_token=LONG_LIVED_USER_TOKEN` — the returned Page `access_token` **never expires** → save it as **`META_ACCESS_TOKEN`**.
 
 ### Step 3: Add GitHub Secrets
 In **Settings → Secrets and variables → Actions → Secrets**, add:
