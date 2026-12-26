@@ -1,10 +1,10 @@
 {
-  "id": "69243d43b4427efeadd5a628",
-  "title": "Modern 1 bedr apartment newly furnished",
-  "city": "Bağcılar",
+  "id": "69243da2b4427efeadd5b1c0",
+  "title": "Modern & Cozy 1Bdr in Vibrant Beyoğlu",
+  "city": "Beyoğlu",
   "model_type": "short_term",
-  "source_price": 55,
-  "price": 66,
+  "source_price": 50,
+  "price": 60,
   "currency": "USD",
   "price_period": "night",
   "aspect_ratio": "1:1",
@@ -14,10 +14,10 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1280x853",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 201.1
+      "size_kb": 147.4
     },
     {
       "index": 2,
@@ -26,7 +26,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 233.0
+      "size_kb": 179.5
     },
     {
       "index": 3,
@@ -35,7 +35,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 220.7
+      "size_kb": 163.6
     },
     {
       "index": 4,
@@ -44,34 +44,34 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 140.2
+      "size_kb": 164.6
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "5856x3904",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 162.6
+      "size_kb": 164.5
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "5683x3788",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 125.4
+      "size_kb": 88.6
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "5784x3856",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 144.5
+      "size_kb": 153.7
     },
     {
       "index": 8,
@@ -80,7 +80,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 152.7
+      "size_kb": 144.7
     },
     {
       "index": 9,
@@ -89,16 +89,16 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 205.5
+      "size_kb": 199.5
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "9030x6020",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 144.1
+      "size_kb": 143.2
     },
     {
       "index": 11,
@@ -107,43 +107,43 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 117.7
+      "size_kb": 122.2
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5842x3895",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 167.3
+      "size_kb": 137.2
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5824x3882",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 169.2
+      "size_kb": 179.4
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "5736x3824",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 137.6
+      "size_kb": 111.8
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "5792x3861",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 168.5
+      "size_kb": 161.1
     },
     {
       "index": 16,
@@ -152,57 +152,57 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 165.6
+      "size_kb": 129.3
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "5692x3795",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 143.0
+      "size_kb": 212.9
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "1356x904",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 114.8
+      "size_kb": 120.8
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "1356x904",
+      "original_size": "3037x2546",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 168.4
+      "size_kb": 153.9
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "1284x1926",
+      "original_size": "3457x3000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 206.7
+      "size_kb": 187.4
     }
   ],
-  "instagram_caption": "✨ شقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $66 لليلة\n\nشقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ شقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $66 لليلة\n\nشقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2026-12-26T19:20:10.066388+00:00",
-  "published_at": "2026-12-26T19:22:35.777473+00:00",
+  "instagram_caption": "✨ شقة حديثة ومريحة بغرفة نوم واحدة في بيوغلو النابضة بالحياة\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 40 م²\n💰 ابتداءً من $60 لليلة\n\nشقة حديثة ومريحة بغرفة نوم واحدة في بيوغلو النابضة بالحياة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة حديثة ومريحة بغرفة نوم واحدة في بيوغلو النابضة بالحياة\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 40 م²\n💰 ابتداءً من $60 لليلة\n\nشقة حديثة ومريحة بغرفة نوم واحدة في بيوغلو النابضة بالحياة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2026-12-26T22:31:49.506511+00:00",
+  "published_at": "2026-12-26T22:34:51.503039+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1067629239715326",
+      "id": "103749882768923_1067742859703964",
       "post_supports_client_mutation_id": true,
       "photo_count": 20
     },
     "instagram": {
-      "id": "18086672318441783",
+      "id": "18121873316521710",
       "photo_count": 20
     }
   }
