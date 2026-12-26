@@ -1,10 +1,10 @@
 {
-  "id": "6946ad14c2d149373ad8f250",
-  "title": "استوديو عصري مع شرفة في بيوغلو",
-  "city": "Beyoğlu",
+  "id": "69243d43b4427efeadd5a628",
+  "title": "Modern 1 bedr apartment newly furnished",
+  "city": "Bağcılar",
   "model_type": "short_term",
-  "source_price": 50,
-  "price": 60,
+  "source_price": 55,
+  "price": 66,
   "currency": "USD",
   "price_period": "night",
   "aspect_ratio": "1:1",
@@ -14,28 +14,28 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "2528x1696",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 169.0
+      "size_kb": 201.1
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "2300x1543",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 225.6
+      "size_kb": 233.0
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "2528x1696",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 190.7
+      "size_kb": 220.7
     },
     {
       "index": 4,
@@ -44,165 +44,165 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 257.3
+      "size_kb": 140.2
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "2528x1696",
+      "original_size": "5856x3904",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 182.6
+      "size_kb": 162.6
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "2528x1696",
+      "original_size": "5683x3788",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 141.3
+      "size_kb": 125.4
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "2528x1696",
+      "original_size": "5784x3856",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 178.1
+      "size_kb": 144.5
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "3950x5925",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 115.2
+      "size_kb": 152.7
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "3982x5973",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 124.6
+      "size_kb": 205.5
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "6000x4000",
+      "original_size": "9030x6020",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 101.2
+      "size_kb": 144.1
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "2528x1696",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 154.8
+      "size_kb": 117.7
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "4000x6000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 107.8
+      "size_kb": 167.3
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "4000x6000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 128.3
+      "size_kb": 169.2
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5736x3824",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 141.5
+      "size_kb": 137.6
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "3758x5637",
+      "original_size": "5792x3861",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 110.4
+      "size_kb": 168.5
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "4000x6000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 135.7
+      "size_kb": 165.6
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5692x3795",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 259.6
+      "size_kb": 143.0
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "5702x3802",
+      "original_size": "1356x904",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 241.0
+      "size_kb": 114.8
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1356x904",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 336.8
+      "size_kb": 168.4
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "1200x1600",
+      "original_size": "1284x1926",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 167.4
+      "size_kb": 206.7
     }
   ],
-  "instagram_caption": "✨ استوديو عصري مع شرفة في بيوغلو\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 35 م²\n💰 ابتداءً من $60 لليلة\n\nشقة مشرقة وعصرية في قلب بيوغلو، مزودة بسرير مريح وأريكة وجميع المستلزمات الأساسية لإقامة هادئة. مثالية للأزواج والمسافرين بمفردهم.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ استوديو عصري مع شرفة في بيوغلو\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 35 م²\n💰 ابتداءً من $60 لليلة\n\nشقة مشرقة وعصرية في قلب بيوغلو، مزودة بسرير مريح وأريكة وجميع المستلزمات الأساسية لإقامة هادئة. مثالية للأزواج والمسافرين بمفردهم.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2026-12-26T09:51:50.305368+00:00",
-  "published_at": "2026-12-26T09:54:33.263936+00:00",
+  "instagram_caption": "✨ شقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $66 لليلة\n\nشقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $66 لليلة\n\nشقة حديثة بغرفة نوم واحدة مفروشة حديثًا\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2026-12-26T19:20:10.066388+00:00",
+  "published_at": "2026-12-26T19:22:35.777473+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1067167969761453",
+      "id": "103749882768923_1067629239715326",
       "post_supports_client_mutation_id": true,
       "photo_count": 20
     },
     "instagram": {
-      "id": "18105084695079311",
+      "id": "18086672318441783",
       "photo_count": 20
     }
   }

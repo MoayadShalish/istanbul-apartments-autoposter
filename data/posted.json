@@ -17,5 +17,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243d43b4427efeadd5a628": {
+    "title": "Modern 1 bedr apartment newly furnished",
+    "city": "Bağcılar",
+    "price": 66,
+    "image_count": 20,
+    "last_posted_at": "2026-12-26T19:22:35.777473+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1067629239715326",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18086672318441783",
+        "photo_count": 20
+      }
+    }
   }
 }
