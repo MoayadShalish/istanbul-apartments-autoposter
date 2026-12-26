@@ -264,6 +264,24 @@ def publish_prepared(platforms: list[str], max_images: int = 20) -> int:
     return 1 if any_error else 0
 
 
+def _parse_int_env(name: str, default: int) -> int:
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return default
+    digits = "".join(ch for ch in raw.split()[0] if ch.isdigit())
+    return int(digits) if digits else default
+
+
+def _clean_filter_env(name: str) -> str | None:
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return None
+    low = raw.lower()
+    if " or " in low or low.startswith("e.g.") or "(default)" in low:
+        return None
+    return raw
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Free Instagram & Facebook 20-image carousel auto-poster."
@@ -276,12 +294,12 @@ def main() -> None:
     parser.add_argument(
         "--max-images",
         type=int,
-        default=int(os.environ.get("MAX_IMAGES", "20")),
+        default=_parse_int_env("MAX_IMAGES", 20),
         help="Max images per carousel post (default: 20)",
     )
     parser.add_argument(
         "--aspect-ratio",
-        default=os.environ.get("ASPECT_RATIO", "1:1"),
+        default=os.environ.get("ASPECT_RATIO", "1:1").split()[0],
         choices=["1:1", "4:5", "4:3"],
         help="Normalized aspect ratio for all carousel images (default: 1:1)",
     )
@@ -302,8 +320,8 @@ def main() -> None:
         help="Publish the post prepared in data/pending_post.json",
     )
     parser.add_argument("--skip-scrape", action="store_true", help="Use cached data/apartments.json")
-    parser.add_argument("--model-type", default=os.environ.get("MODEL_TYPE") or None)
-    parser.add_argument("--city", default=os.environ.get("CITY_FILTER") or None)
+    parser.add_argument("--model-type", default=_clean_filter_env("MODEL_TYPE"))
+    parser.add_argument("--city", default=_clean_filter_env("CITY_FILTER"))
     parser.add_argument(
         "--no-cycle",
         action="store_true",
