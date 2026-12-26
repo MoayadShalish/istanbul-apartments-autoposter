@@ -1,0 +1,60 @@
+# Istanbul Apartments — Free 4× Daily Instagram & Facebook Carousel Auto-Poster
+
+100% free Python + GitHub Actions pipeline that:
+1. Scrapes active Istanbul furnished apartments and downloads **up to 20 full-resolution photos** per listing.
+2. Automatically normalizes every photo to a uniform social-media aspect ratio (**`1:1` 1080×1080** or **`4:5` 1080×1350**) and optimizes JPEGs well below Meta's 8 MB limit.
+3. Applies automatic price markup:
+   - Price `< 100`: **+20%**
+   - Price `>= 100`: **+15%**
+4. Generates clean, **brand-neutral Arabic captions & hashtags** with **zero links or mentions of the original website or company**.
+5. Publishes **4 times a day** (**9:30 AM, 1:00 PM, 6:00 PM, 10:00 PM Türkiye time**) as up-to-20-image carousels on **Instagram** and multi-photo posts on **Facebook Page** using the free official Meta Graph API.
+
+---
+
+## Cost Breakdown: \$0 / month
+- **Scraping & image processing**: Python + Pillow (open source, free).
+- **Scheduling**: GitHub Actions (free tier).
+- **Image hosting for Instagram**: Free GitHub raw URLs (`raw.githubusercontent.com`) when the repo is public (your secrets stay 100% encrypted & private).
+- **Publishing**: Official Meta Graph API (100% free).
+
+> **Note on Instagram 20-image carousels:** The publisher submits up to **20 images** per carousel. If your Meta app/account tier still enforces the older 10-image Graph API cap, it automatically falls back to 10 images so the post never fails. Facebook Pages always receive up to 20 photos via direct upload.
+
+---
+
+## Setup Guide (10 Minutes, Completely Free)
+
+### Step 1: Prerequisites
+- A **Facebook Page** you manage.
+- An **Instagram Business or Creator** account linked to that Facebook Page (*Facebook Page Settings → Linked Accounts → Instagram*).
+- Keep this GitHub repository **Public** so Instagram's servers can fetch the cropped JPEGs from `raw.githubusercontent.com` for free (GitHub Secrets are always encrypted and never exposed).
+
+### Step 2: Create a Free Meta App & Get Credentials
+1. Go to [Meta for Developers](https://developers.facebook.com/apps/) → **Create App** → **Other** → **Business**.
+2. Open **Graph API Explorer** (`developers.facebook.com/tools/explorer/`):
+   - Select your app and click **Generate Access Token** with permissions:
+     `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`, `instagram_content_publish`.
+3. Run `GET me/accounts?fields=id,name,access_token,instagram_business_account`:
+   - `id` → **`FB_PAGE_ID`**
+   - `instagram_business_account.id` → **`IG_USER_ID`**
+4. Exchange your short-lived user token for a 60-day token, then call `GET me/accounts?access_token=LONG_LIVED_USER_TOKEN` — the returned Page `access_token` **never expires** → save it as **`META_ACCESS_TOKEN`**.
+
+### Step 3: Add GitHub Secrets
+In **Settings → Secrets and variables → Actions → Secrets**, add:
+- `META_ACCESS_TOKEN`
+- `FB_PAGE_ID`
+- `IG_USER_ID`
+
+### Step 4: Optional Customization (Repository Variables)
+In **Settings → Secrets and variables → Actions → Variables**:
+- `POST_CTA`: Custom call-to-action line (default: `📩 Send us a DM for availability, dates & booking!`)
+- `ASPECT_RATIO`: `1:1` (default, 1080×1080) or `4:5` (1080×1350)
+- `MAX_IMAGES`: `20` (default)
+- `MODEL_TYPE`: `short_term` or `long_term`
+- `CITY_FILTER`: e.g. `Beyoğlu,Şişli,Beşiktaş`
+- `PLATFORMS`: `instagram,facebook`
+
+### Step 5: Test Locally
+```bash
+pip install -r requirements.txt
+python3 main.py --dry-run
+```

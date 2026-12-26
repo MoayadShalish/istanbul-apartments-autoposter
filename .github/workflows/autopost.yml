@@ -1,0 +1,88 @@
+name: Auto-Post Istanbul Apartments (4x Daily)
+
+on:
+  schedule:
+    # 4 times daily in Türkiye Time (TRT, UTC+3 — no DST):
+    - cron: "30 6 * * *"   # 09:30 AM TRT
+    - cron: "0 10 * * *"   # 01:00 PM TRT
+    - cron: "0 15 * * *"   # 06:00 PM TRT
+    - cron: "0 19 * * *"   # 10:00 PM TRT
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview post and process images without publishing"
+        type: boolean
+        default: true
+      platforms:
+        description: "Platforms (instagram,facebook)"
+        type: string
+        default: "instagram,facebook"
+      aspect_ratio:
+        description: "Image aspect ratio (1:1 or 4:5)"
+        type: choice
+        options:
+          - "1:1"
+          - "4:5"
+        default: "1:1"
+
+permissions:
+  contents: write
+
+jobs:
+  autopost:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Pillow for aspect-ratio processing
+        run: pip install -r requirements.txt
+
+      - name: Phase 1 — Scrape & prepare up to 20 aspect-ratio-normalized photos
+        env:
+          PLATFORMS: ${{ github.event.inputs.platforms || vars.PLATFORMS || 'instagram,facebook' }}
+          ASPECT_RATIO: ${{ github.event.inputs.aspect_ratio || vars.ASPECT_RATIO || '1:1' }}
+          MAX_IMAGES: ${{ vars.MAX_IMAGES || '20' }}
+          MODEL_TYPE: ${{ vars.MODEL_TYPE || '' }}
+          CITY_FILTER: ${{ vars.CITY_FILTER || '' }}
+          POST_CTA: ${{ vars.POST_CTA || '' }}
+        run: python3 main.py --prepare-only
+
+      - name: Phase 2 — Stage processed images on GitHub (free HTTPS URLs for Instagram)
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add media/current/ data/apartments.json data/pending_post.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: stage processed carousel images"
+            git push
+          fi
+
+      - name: Phase 3 — Publish up to 20-image carousel to Instagram & Facebook
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PLATFORMS: ${{ github.event.inputs.platforms || vars.PLATFORMS || 'instagram,facebook' }}
+          MAX_IMAGES: ${{ vars.MAX_IMAGES || '20' }}
+          PUBLIC_MEDIA_BASE_URL: ${{ vars.PUBLIC_MEDIA_BASE_URL || '' }}
+        run: python3 main.py --publish-prepared
+
+      - name: Phase 4 — Commit updated posting history
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/posted.json data/last_post.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: record published apartment post"
+            git push
+          fi
