@@ -207,11 +207,14 @@ def _build_specs_ar(apt: dict[str, Any]) -> list[str]:
 
 
 def _build_summary_ar(apt: dict[str, Any], max_len: int = 280) -> str:
+    title_norm = " ".join(str(apt.get("title") or "").lower().split())
     text = strip_source_branding(str(apt.get("short_summary") or ""))
-    if not text:
+    if not text or " ".join(text.lower().split()) == title_norm:
         raw = str(apt.get("summary") or "").strip()
         first_para = raw.split("\n\n")[0].replace("\n", " ").strip()
         text = strip_source_branding(" ".join(first_para.split()))
+    if " ".join(text.lower().split()) == title_norm:
+        return ""
     text = _ensure_arabic(text, fallback="")
     if len(text) > max_len:
         text = text[: max_len - 1].rsplit(" ", 1)[0].rstrip(".,;:،؛") + "…"

@@ -8,7 +8,7 @@ import json
 import os
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -23,6 +23,45 @@ APARTMENTS_FILE = DATA_DIR / "apartments.json"
 POSTED_FILE = DATA_DIR / "posted.json"
 PENDING_FILE = DATA_DIR / "pending_post.json"
 LAST_POST_FILE = DATA_DIR / "last_post.json"
+SLOTS_FILE = DATA_DIR / "slots.json"
+
+TRT = timezone(timedelta(hours=3))
+# Target posting times in Türkiye Time (hour, minute, label)
+TARGET_SLOTS: tuple[tuple[int, int, str], ...] = (
+    (9, 30, "0930"),
+    (13, 0, "1300"),
+    (18, 0, "1800"),
+    (22, 0, "2200"),
+)
+
+
+def current_trt_slot_key(now_utc: datetime | None = None) -> str:
+    """Return the nearest target TRT slot key like '2026-12-27_1300'."""
+    now_trt = (now_utc or datetime.now(timezone.utc)).astimezone(TRT)
+    now_mins = now_trt.hour * 60 + now_trt.minute
+    best_label = min(
+        TARGET_SLOTS,
+        key=lambda s: abs((s[0] * 60 + s[1]) - now_mins),
+    )[2]
+    return f"{now_trt.strftime('%Y-%m-%d')}_{best_label}"
+
+
+def is_slot_already_posted(slot_key: str) -> bool:
+    slots: dict[str, Any] = _load_json(SLOTS_FILE, {})
+    return slot_key in slots
+
+
+def mark_slot_posted(slot_key: str, apt_id: str) -> None:
+    slots: dict[str, Any] = _load_json(SLOTS_FILE, {})
+    slots[slot_key] = {
+        "apartment_id": apt_id,
+        "posted_at": datetime.now(timezone.utc).isoformat(),
+    }
+    # Keep only the most recent 120 slot entries (~30 days)
+    if len(slots) > 120:
+        for old_key in sorted(slots.keys())[:-120]:
+            slots.pop(old_key, None)
+    _save_json(SLOTS_FILE, slots)
 
 
 def _load_json(path: Path, default: Any) -> Any:
@@ -260,6 +299,10 @@ def publish_prepared(platforms: list[str], max_images: int = 20) -> int:
             "last_results": results,
         }
         _save_json(POSTED_FILE, posted_map)
+        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("RECORD_SLOT") == "1":
+            slot_key = current_trt_slot_key()
+            mark_slot_posted(slot_key, pending["id"])
+            print(f"Recorded completed schedule slot: {slot_key}")
 
     return 1 if any_error else 0
 
@@ -282,9 +325,21 @@ def _clean_filter_env(name: str) -> str | None:
     return raw
 
 
+def _write_github_output(key: str, value: str) -> None:
+    out_file = os.environ.get("GITHUB_OUTPUT")
+    if out_file:
+        with open(out_file, "a", encoding="utf-8") as fh:
+            fh.write(f"{key}={value}\n")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Free Instagram & Facebook 20-image carousel auto-poster."
+    )
+    parser.add_argument(
+        "--check-slot",
+        action="store_true",
+        help="Check if the current TRT schedule slot still needs to post and write GITHUB_OUTPUT",
     )
     parser.add_argument(
         "--platforms",
@@ -328,6 +383,15 @@ def main() -> None:
         default=os.environ.get("CYCLE_WHEN_EXHAUSTED", "true").lower() in ("0", "false", "no"),
     )
     args = parser.parse_args()
+
+    if args.check_slot:
+        slot_key = current_trt_slot_key()
+        already = is_slot_already_posted(slot_key)
+        should_run = "false" if already else "true"
+        _write_github_output("slot_key", slot_key)
+        _write_github_output("should_run", should_run)
+        print(f"TRT slot {slot_key}: already_posted={already} -> should_run={should_run}")
+        sys.exit(0)
 
     platforms = [p.strip().lower() for p in args.platforms.split(",") if p.strip()]
 
