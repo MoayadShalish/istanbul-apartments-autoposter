@@ -74,5 +74,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243d69b4427efeadd5aaa3": {
+    "title": "14th floor Brand new cozy 2BR Apt",
+    "city": "Bağcılar",
+    "price": 2242,
+    "image_count": 20,
+    "last_posted_at": "2026-12-27T20:53:01.131117+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1068685479609702",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "17876600001692389",
+        "photo_count": 20
+      }
+    }
   }
 }
