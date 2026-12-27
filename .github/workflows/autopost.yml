@@ -2,16 +2,10 @@ name: Auto-Post Istanbul Apartments (4x Daily)
 
 on:
   schedule:
-    # Off-peak minutes avoid GitHub Actions :00/:30 congestion drops.
-    # Each target TRT time has a primary + 25-min backup cron; data/slots.json prevents duplicates.
-    - cron: "27 6 * * *"   # 09:30 AM TRT (primary)
-    - cron: "52 6 * * *"   # 09:30 AM TRT (backup if primary dropped)
-    - cron: "57 9 * * *"   # 01:00 PM TRT (primary)
-    - cron: "22 10 * * *"  # 01:00 PM TRT (backup if primary dropped)
-    - cron: "57 14 * * *"  # 06:00 PM TRT (primary)
-    - cron: "22 15 * * *"  # 06:00 PM TRT (backup if primary dropped)
-    - cron: "57 18 * * *"  # 10:00 PM TRT (primary)
-    - cron: "22 19 * * *"  # 10:00 PM TRT (backup if primary dropped)
+    # Single off-peak hourly check from 09:17 to 23:17 Türkiye Time (TRT, UTC+3).
+    # Each of the 4 daily slots (09:30, 13:00, 18:00, 22:00 TRT) has a 3-hour catch-up window,
+    # and data/slots.json guarantees each slot posts at most once per day.
+    - cron: "17 6-20 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

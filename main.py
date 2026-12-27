@@ -27,16 +27,32 @@ SLOTS_FILE = DATA_DIR / "slots.json"
 
 TRT = timezone(timedelta(hours=3))
 # Target posting times in Türkiye Time (hour, minute, label)
+# Each slot stays eligible from 15 min before until 3 hours after its target time.
 TARGET_SLOTS: tuple[tuple[int, int, str], ...] = (
-    (9, 30, "0930"),
-    (13, 0, "1300"),
-    (18, 0, "1800"),
-    (22, 0, "2200"),
+    (9, 30, "0930"),   # 09:15 - 12:30 TRT
+    (13, 0, "1300"),   # 12:45 - 16:00 TRT
+    (18, 0, "1800"),   # 17:45 - 21:00 TRT
+    (22, 0, "2200"),   # 21:45 - 23:59 TRT
 )
 
 
+def active_trt_slot_key(now_utc: datetime | None = None) -> str | None:
+    """Return the active TRT slot key if now falls inside a slot's window, else None."""
+    now_trt = (now_utc or datetime.now(timezone.utc)).astimezone(TRT)
+    now_mins = now_trt.hour * 60 + now_trt.minute
+    date_str = now_trt.strftime("%Y-%m-%d")
+    for hour, minute, label in TARGET_SLOTS:
+        target_mins = hour * 60 + minute
+        if target_mins - 15 <= now_mins <= min(23 * 60 + 59, target_mins + 180):
+            return f"{date_str}_{label}"
+    return None
+
+
 def current_trt_slot_key(now_utc: datetime | None = None) -> str:
-    """Return the nearest target TRT slot key like '2026-12-27_1300'."""
+    """Return active TRT slot key, or nearest target slot key for manual runs."""
+    active = active_trt_slot_key(now_utc)
+    if active:
+        return active
     now_trt = (now_utc or datetime.now(timezone.utc)).astimezone(TRT)
     now_mins = now_trt.hour * 60 + now_trt.minute
     best_label = min(
@@ -384,7 +400,12 @@ def main() -> None:
     args = parser.parse_args()
 
     if args.check_slot:
-        slot_key = current_trt_slot_key()
+        slot_key = active_trt_slot_key()
+        if not slot_key:
+            _write_github_output("slot_key", "none")
+            _write_github_output("should_run", "false")
+            print("Outside active TRT posting windows -> should_run=false")
+            sys.exit(0)
         already = is_slot_already_posted(slot_key)
         should_run = "false" if already else "true"
         _write_github_output("slot_key", slot_key)
