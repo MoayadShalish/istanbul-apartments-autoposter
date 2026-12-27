@@ -13,7 +13,6 @@ from pathlib import Path
 from typing import Any
 
 from caption import build_caption
-from media_processor import process_gallery
 from publisher import MetaAPIError, publish_facebook_album, publish_instagram_carousel
 from scraper import scrape_apartments, scrape_gallery_images
 
@@ -167,6 +166,8 @@ def prepare_next_post(
             print(f"Warning: detail gallery scrape failed ({exc}); falling back to cover photo.")
     if not gallery_urls:
         gallery_urls = list(apt.get("images") or ([apt["image_url"]] if apt.get("image_url") else []))
+
+    from media_processor import process_gallery
 
     print(f"Processing {len(gallery_urls)} gallery photos -> {aspect_ratio} JPEGs in {MEDIA_DIR}/")
     processed_images = process_gallery(
