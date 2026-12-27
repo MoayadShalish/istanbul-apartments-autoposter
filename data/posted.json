@@ -55,5 +55,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69c3ec53a14bbd495802605d": {
+    "title": "فيلا بإطلالة بانورامية على البحر مع مسبح خاص",
+    "city": "Büyükçekmece",
+    "price": 115,
+    "image_count": 20,
+    "last_posted_at": "2026-12-27T15:20:01.070289+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1068438819634368",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18112588060966076",
+        "photo_count": 20
+      }
+    }
   }
 }
