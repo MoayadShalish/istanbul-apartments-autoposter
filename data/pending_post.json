@@ -1,12 +1,12 @@
 {
-  "id": "69c3ec53a14bbd495802605d",
-  "title": "فيلا بإطلالة بانورامية على البحر مع مسبح خاص",
-  "city": "Büyükçekmece",
-  "model_type": "short_term",
-  "source_price": 100,
-  "price": 115,
+  "id": "69243d69b4427efeadd5aaa3",
+  "title": "14th floor Brand new cozy 2BR Apt",
+  "city": "Bağcılar",
+  "model_type": "unfurnished",
+  "source_price": 1950,
+  "price": 2242,
   "currency": "USD",
-  "price_period": "night",
+  "price_period": "month",
   "aspect_ratio": "1:1",
   "image_count": 20,
   "images": [
@@ -14,184 +14,184 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 328.7
+      "size_kb": 196.9
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 288.9
+      "size_kb": 168.0
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 348.3
+      "size_kb": 184.3
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "2048x1365",
+      "original_size": "3873x5810",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 291.8
+      "size_kb": 135.9
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 288.5
+      "size_kb": 175.0
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 319.2
+      "size_kb": 170.9
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 417.9
+      "size_kb": 193.4
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 221.8
+      "size_kb": 179.6
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5883x3922",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 213.0
+      "size_kb": 169.1
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5810x3873",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 255.3
+      "size_kb": 157.8
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 235.8
+      "size_kb": 123.3
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 269.0
+      "size_kb": 135.1
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 255.4
+      "size_kb": 70.6
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 273.9
+      "size_kb": 132.5
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 269.0
+      "size_kb": 131.4
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5866x3912",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 316.4
+      "size_kb": 134.0
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5703x3802",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 246.1
+      "size_kb": 113.5
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 256.0
+      "size_kb": 120.3
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 198.0
+      "size_kb": 158.2
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5900x3934",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 259.4
+      "size_kb": 188.5
     }
   ],
-  "instagram_caption": "✨ فيلا بإطلالة بانورامية على البحر مع مسبح خاص\n📍 بيوك شكمجة، إسطنبول • إقامة يومية وشهرية\n🛏️ 3 غرف نوم • 5 أسرّة • 3 حمامات • حتى 10 ضيوف • 300 م²\n💰 ابتداءً من $115 لليلة\n\n(المسبح غير مُدفأ) صُممت هذه الفيلا الواسعة لاستضافة العائلات ومجموعات الأصدقاء، حيث توفر ملاذاً هادئاً بإطلالات خلابة على البحر والطبيعة المحيطة. تضم العقار مساحات معيشة متعددة، وغرف نوم مريحة، ومطبخاً مجهزاً بالكامل ليمنحك شعوراً وكأنك في منزلك. سواء كنت تزورنا لقضاء عطلة…\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوك_شكمجة #بيوك_شكمجة_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ فيلا بإطلالة بانورامية على البحر مع مسبح خاص\n📍 بيوك شكمجة، إسطنبول • إقامة يومية وشهرية\n🛏️ 3 غرف نوم • 5 أسرّة • 3 حمامات • حتى 10 ضيوف • 300 م²\n💰 ابتداءً من $115 لليلة\n\n(المسبح غير مُدفأ) صُممت هذه الفيلا الواسعة لاستضافة العائلات ومجموعات الأصدقاء، حيث توفر ملاذاً هادئاً بإطلالات خلابة على البحر والطبيعة المحيطة. تضم العقار مساحات معيشة متعددة، وغرف نوم مريحة، ومطبخاً مجهزاً بالكامل ليمنحك شعوراً وكأنك في منزلك. سواء كنت تزورنا لقضاء عطلة…\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوك_شكمجة #بيوك_شكمجة_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2026-12-27T15:18:01.827817+00:00"
+  "instagram_caption": "✨ الطابق الرابع عشر شقة مريحة جديدة من غرفتي نوم\n📍 باغجلار، إسطنبول • إيجار طويل الأمد\n🛏️ غرفتا نوم • 3 أسرّة • حمام واحد • حتى 4 ضيوف • 90 م²\n💰 ابتداءً من $2,242 شهرياً\n\nمنزل مفروش مكون من غرفتي نوم في الطابق الرابع عشر في تويا لإقامة أطول في إسطنبول. الحد الأدنى للإقامة: 101 ليلة. يتم تضمين كافة فواتير الخدمات العامة، دون أي رسوم مرافق إضافية. لا يوجد إيداع ضمان مطلوب.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "facebook_caption": "✨ الطابق الرابع عشر شقة مريحة جديدة من غرفتي نوم\n📍 باغجلار، إسطنبول • إيجار طويل الأمد\n🛏️ غرفتا نوم • 3 أسرّة • حمام واحد • حتى 4 ضيوف • 90 م²\n💰 ابتداءً من $2,242 شهرياً\n\nمنزل مفروش مكون من غرفتي نوم في الطابق الرابع عشر في تويا لإقامة أطول في إسطنبول. الحد الأدنى للإقامة: 101 ليلة. يتم تضمين كافة فواتير الخدمات العامة، دون أي رسوم مرافق إضافية. لا يوجد إيداع ضمان مطلوب.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "prepared_at": "2026-12-27T20:49:48.609940+00:00"
 }
