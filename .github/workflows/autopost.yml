@@ -17,7 +17,7 @@ on:
       dry_run:
         description: "Preview post and process images without publishing"
         type: boolean
-        default: true
+        default: false
       platforms:
         description: "Platforms (instagram,facebook)"
         type: string
@@ -50,7 +50,7 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
-      - name: Check schedule slot (prevent duplicate posts from backup cron)
+      - name: Check schedule slot (prevent duplicate posts from delayed GitHub cron)
         id: slot
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then

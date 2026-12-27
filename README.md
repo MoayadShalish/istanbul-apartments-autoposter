@@ -70,7 +70,25 @@ In **Settings → Secrets and variables → Actions → Variables**:
 3. Click **Run workflow** (on the right):
    - **Safe preview test:** Leave **Preview post and process images without publishing (`dry_run`)** checked (`true`) and click **Run workflow**. Click the run after ~30 seconds to view the generated Arabic caption and processed images in the logs.
    - **Publish a real test post:** Click **Run workflow** again, **uncheck** `dry_run` (`false`), and click **Run workflow** — it will publish immediately to your Facebook Page and Instagram!
-4. Once verified, you don't need to touch anything — GitHub Actions will automatically post **4 times daily** (9:30 AM, 1:00 PM, 6:00 PM, and 10:00 PM Türkiye time).
+4. Once verified, you can rely on GitHub's built-in schedule, **or** for exact-to-the-minute reliability (since GitHub Actions' built-in `schedule` cron frequently delays or drops jobs), add a free **cron-job.org** trigger below.
+
+### Step 6 (Recommended): Exact-to-the-Minute Free Scheduling via `cron-job.org`
+GitHub Actions' built-in `schedule` event is best-effort and can run hours late or skip runs, while `workflow_dispatch` starts within seconds. You can trigger `workflow_dispatch` on the **exact minute** for **\$0/month**:
+1. Create a fine-grained GitHub token at `https://github.com/settings/personal-access-tokens/new`:
+   - **Repository access:** Only select `istanbul-apartments-autoposter`
+   - **Repository permissions → Actions:** `Read and write`
+   - Generate and copy the token (`github_pat_...`).
+2. Create a free account at `https://cron-job.org` (no credit card required).
+3. Create **4 cronjobs** (or 1 cronjob with 4 custom times) in timezone **`Europe/Istanbul`** for **`09:30`**, **`13:00`**, **`18:00`**, and **`22:00`**:
+   - **URL:** `https://api.github.com/repos/MoayadShalish/istanbul-apartments-autoposter/actions/workflows/autopost.yml/dispatches`
+   - **Request method (Advanced tab):** `POST`
+   - **Headers:**
+     - `Accept`: `application/vnd.github+json`
+     - `Authorization`: `Bearer YOUR_GITHUB_PAT`
+     - `X-GitHub-Api-Version`: `2022-11-28`
+     - `Content-Type`: `application/json`
+   - **Request body:** `{"ref":"main"}`
+   *(Duplicate-post protection via `data/slots.json` automatically prevents double-posting if GitHub's built-in cron fires later for the same slot.)*
 
 ### Optional: Run on Your Own Computer (Terminal / PowerShell)
 Only needed if you want to test on your own PC instead of GitHub:

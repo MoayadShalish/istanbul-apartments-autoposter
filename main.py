@@ -299,10 +299,9 @@ def publish_prepared(platforms: list[str], max_images: int = 20) -> int:
             "last_results": results,
         }
         _save_json(POSTED_FILE, posted_map)
-        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("RECORD_SLOT") == "1":
-            slot_key = current_trt_slot_key()
-            mark_slot_posted(slot_key, pending["id"])
-            print(f"Recorded completed schedule slot: {slot_key}")
+        slot_key = current_trt_slot_key()
+        mark_slot_posted(slot_key, pending["id"])
+        print(f"Recorded completed schedule slot: {slot_key}")
 
     return 1 if any_error else 0
 
