@@ -112,5 +112,24 @@
         "photo_count": 20
       }
     }
+  },
+  "6997185050bfeb90dbc73764": {
+    "title": "Stylish & Inviting Flat in the City Center",
+    "city": "Bağcılar",
+    "price": 60,
+    "image_count": 20,
+    "last_posted_at": "2026-12-28T19:52:57.733957+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1069673832844200",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "17918868111583176",
+        "photo_count": 20
+      }
+    }
   }
 }
