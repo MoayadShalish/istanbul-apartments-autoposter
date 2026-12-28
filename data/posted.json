@@ -93,5 +93,24 @@
         "photo_count": 20
       }
     }
+  },
+  "695f10cdfbd59617a86faff8": {
+    "title": "Modern 2BR | City View",
+    "city": "Bağcılar",
+    "price": 84,
+    "image_count": 20,
+    "last_posted_at": "2026-12-28T13:48:47.263876+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1069375356207381",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18090836801713746",
+        "photo_count": 20
+      }
+    }
   }
 }
