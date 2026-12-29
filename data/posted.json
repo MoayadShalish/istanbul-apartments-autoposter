@@ -150,5 +150,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243da0b4427efeadd5b171": {
+    "title": "Stylish City Getaway-Explore the Urban Delights",
+    "city": "Beyoğlu",
+    "price": 96,
+    "image_count": 20,
+    "last_posted_at": "2026-12-29T10:12:04.157296+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1070227849455465",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18036423050919633",
+        "photo_count": 20
+      }
+    }
   }
 }
