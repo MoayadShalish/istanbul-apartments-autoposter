@@ -1,12 +1,12 @@
 {
-  "id": "69243de3b4427efeadd5b48f",
-  "title": "Modern & Stylish 1 Bdr Taksim Palas Living",
-  "city": "Şişli",
-  "model_type": "long_term",
-  "source_price": 2010,
-  "price": 2312,
+  "id": "69243da0b4427efeadd5b171",
+  "title": "Stylish City Getaway-Explore the Urban Delights",
+  "city": "Beyoğlu",
+  "model_type": "short_term",
+  "source_price": 80,
+  "price": 96,
   "currency": "USD",
-  "price_period": "month",
+  "price_period": "night",
   "aspect_ratio": "1:1",
   "image_count": 20,
   "images": [
@@ -14,64 +14,64 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "5970x3980",
+      "original_size": "5733x3822",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 191.7
+      "size_kb": 251.7
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "5952x3968",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 281.4
+      "size_kb": 243.4
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "5985x3990",
+      "original_size": "5611x3741",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 236.4
+      "size_kb": 122.9
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5611x3658",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 222.7
+      "size_kb": 160.6
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "5976x3984",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 253.6
+      "size_kb": 269.9
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5506x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 189.8
+      "size_kb": 152.0
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "5985x3990",
+      "original_size": "5647x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 235.4
+      "size_kb": 184.1
     },
     {
       "index": 8,
@@ -80,7 +80,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 242.7
+      "size_kb": 165.9
     },
     {
       "index": 9,
@@ -89,52 +89,52 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 203.0
+      "size_kb": 202.6
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "5988x3992",
+      "original_size": "5193x3674",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 131.3
+      "size_kb": 205.3
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 246.3
+      "size_kb": 265.4
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "5997x3998",
+      "original_size": "960x1280",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 227.0
+      "size_kb": 184.9
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "5991x3994",
+      "original_size": "3700x5771",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 108.2
+      "size_kb": 168.2
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "5946x3964",
+      "original_size": "3135x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 146.4
+      "size_kb": 129.8
     },
     {
       "index": 15,
@@ -143,55 +143,55 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 236.6
+      "size_kb": 170.7
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "5982x3988",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 245.3
+      "size_kb": 267.2
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "6000x4000",
+      "original_size": "4835x3576",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 305.7
+      "size_kb": 220.1
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "4000x6000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 145.9
+      "size_kb": 181.8
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "5994x3996",
+      "original_size": "4718x3494",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 334.9
+      "size_kb": 204.1
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "1371x920",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 237.7
+      "size_kb": 171.5
     }
   ],
-  "instagram_caption": "✨ حديثة وأنيقة 1 غرفة نوم تقسيم بالاس ليفينج\n📍 شيشلي، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $2,312 شهرياً\n\nغرفة معيشة حديثة وأنيقة بغرفة نوم واحدة في قصر تقسيم\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #شيشلي #شيشلي_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "facebook_caption": "✨ حديثة وأنيقة 1 غرفة نوم تقسيم بالاس ليفينج\n📍 شيشلي، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $2,312 شهرياً\n\nغرفة معيشة حديثة وأنيقة بغرفة نوم واحدة في قصر تقسيم\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #شيشلي #شيشلي_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "prepared_at": "2026-12-29T06:45:32.424236+00:00"
+  "instagram_caption": "✨ ملاذ مدينة أنيق - استكشف المسرات الحضرية\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 70 م²\n💰 ابتداءً من $96 لليلة\n\nجديدة تمامًا، بأسقف عالية 3.20 مترًا، وزخارف جدارية أصلية وشرفة. تقع هذه الشقة في منطقة Beyoglu - Cukurcuma، على بعد دقيقتين فقط سيراً على الأقدام من شارع الاستقلال، قلب وروح الحياة الثقافية في إسطنبول.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ ملاذ مدينة أنيق - استكشف المسرات الحضرية\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 70 م²\n💰 ابتداءً من $96 لليلة\n\nجديدة تمامًا، بأسقف عالية 3.20 مترًا، وزخارف جدارية أصلية وشرفة. تقع هذه الشقة في منطقة Beyoglu - Cukurcuma، على بعد دقيقتين فقط سيراً على الأقدام من شارع الاستقلال، قلب وروح الحياة الثقافية في إسطنبول.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2026-12-29T10:08:47.368114+00:00"
 }
