@@ -131,5 +131,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243de3b4427efeadd5b48f": {
+    "title": "Modern & Stylish 1 Bdr Taksim Palas Living",
+    "city": "Şişli",
+    "price": 2312,
+    "image_count": 20,
+    "last_posted_at": "2026-12-29T06:47:27.877369+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1070090359469214",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18036281573857972",
+        "photo_count": 20
+      }
+    }
   }
 }
