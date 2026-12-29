@@ -1,10 +1,10 @@
 {
-  "id": "69243d96b4427efeadd5b035",
-  "title": "Family-Friendly Home with beautiful view",
-  "city": "Beyoğlu",
+  "id": "69243d98b4427efeadd5b084",
+  "title": "شقة مريحة بغرفة نوم واحدة",
+  "city": "Beylikdüzü",
   "model_type": "short_term",
-  "source_price": 90,
-  "price": 108,
+  "source_price": 50,
+  "price": 60,
   "currency": "USD",
   "price_period": "night",
   "aspect_ratio": "1:1",
@@ -14,195 +14,195 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 219.7
+      "size_kb": 265.1
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 254.4
+      "size_kb": 182.1
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 166.6
+      "size_kb": 270.7
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 226.6
+      "size_kb": 324.8
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "1500x1000",
+      "original_size": "1248x832",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 229.8
+      "size_kb": 181.5
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 219.3
+      "size_kb": 134.1
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "1500x1000",
+      "original_size": "1248x832",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 217.5
+      "size_kb": 148.0
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 228.2
+      "size_kb": 148.9
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 202.8
+      "size_kb": 148.4
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 187.3
+      "size_kb": 129.8
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 169.1
+      "size_kb": 126.9
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 192.2
+      "size_kb": 116.4
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 217.9
+      "size_kb": 114.8
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "1500x1000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 142.3
+      "size_kb": 502.7
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "1500x1000",
+      "original_size": "5964x3976",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 152.0
+      "size_kb": 116.0
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "1500x1000",
+      "original_size": "3972x5958",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 183.3
+      "size_kb": 129.6
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "1500x1000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 156.5
+      "size_kb": 162.4
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "1500x1000",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 158.6
+      "size_kb": 187.7
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "1500x1000",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 159.1
+      "size_kb": 223.3
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "1500x1000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 146.2
+      "size_kb": 319.2
     }
   ],
-  "instagram_caption": "✨ شقة مفروشة للإيجار في بيوغلو\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $108 لليلة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ شقة مفروشة للإيجار في بيوغلو\n📍 بيوغلو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $108 لليلة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2026-12-29T15:11:24.249604+00:00",
-  "published_at": "2026-12-29T15:13:24.698880+00:00",
+  "instagram_caption": "✨ شقة مريحة بغرفة نوم واحدة\n📍 بيليك دوزو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 50 م²\n💰 ابتداءً من $60 لليلة\n\nتجمع هذه الشقة الجديدة كلياً والمفروشة بأناقة، الواقعة في الطابق الأول، بين الراحة والرقي، وتوفر ملاذاً هادئاً في منطقة ساكنة من إسطنبول. صُممت بعناية بألوان دافئة ولمسات عصرية، وتضم جميع المستلزمات الأساسية: مطبخ مجهز بالكامل، وإنترنت لاسلكي عالي السرعة، ومساحة مريحة على بُعد…\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيليك_دوزو #بيليك_دوزو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة مريحة بغرفة نوم واحدة\n📍 بيليك دوزو، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 50 م²\n💰 ابتداءً من $60 لليلة\n\nتجمع هذه الشقة الجديدة كلياً والمفروشة بأناقة، الواقعة في الطابق الأول، بين الراحة والرقي، وتوفر ملاذاً هادئاً في منطقة ساكنة من إسطنبول. صُممت بعناية بألوان دافئة ولمسات عصرية، وتضم جميع المستلزمات الأساسية: مطبخ مجهز بالكامل، وإنترنت لاسلكي عالي السرعة، ومساحة مريحة على بُعد…\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيليك_دوزو #بيليك_دوزو_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2026-12-29T15:19:45.693272+00:00",
+  "published_at": "2026-12-29T15:23:11.627019+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1070489966095920",
+      "id": "103749882768923_1070507946094122",
       "post_supports_client_mutation_id": true,
       "photo_count": 20
     },
     "instagram": {
-      "id": "18657398413063204",
+      "id": "18085974683601536",
       "photo_count": 20
     }
   }
