@@ -207,5 +207,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69a98d8e8406da3f608b5e18": {
+    "title": "Stylish cozy studio bedroom apartment",
+    "city": "Bağcılar",
+    "price": 1449,
+    "image_count": 14,
+    "last_posted_at": "2026-12-29T19:52:27.611469+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1070722226072694",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 14
+      },
+      "instagram": {
+        "id": "18020628840000184",
+        "photo_count": 14
+      }
+    }
   }
 }
