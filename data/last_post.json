@@ -1,12 +1,12 @@
 {
-  "id": "693437d1b719404a14806e36",
-  "title": "Spacious 1BR with City View",
-  "city": "Bağcılar",
-  "model_type": "short_term",
-  "source_price": 55,
-  "price": 66,
+  "id": "69243cfbb4427efeadd59e45",
+  "title": "Family Home 2bedr with balcony",
+  "city": "Başakşehir",
+  "model_type": "long_term",
+  "source_price": 2400,
+  "price": 2760,
   "currency": "USD",
-  "price_period": "night",
+  "price_period": "month",
   "aspect_ratio": "1:1",
   "image_count": 20,
   "images": [
@@ -14,195 +14,195 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 183.3
+      "size_kb": 165.3
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 186.8
+      "size_kb": 150.5
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5576x3717",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 177.9
+      "size_kb": 204.2
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 206.0
+      "size_kb": 187.1
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 191.2
+      "size_kb": 145.4
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 212.5
+      "size_kb": 128.4
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "2048x1365",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 116.7
+      "size_kb": 238.4
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5754x3836",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 197.9
+      "size_kb": 153.1
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 180.8
+      "size_kb": 195.9
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5707x3804",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 224.1
+      "size_kb": 139.1
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5809x3873",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 159.2
+      "size_kb": 172.1
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "1365x2048",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 216.4
+      "size_kb": 154.0
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5790x3860",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 155.1
+      "size_kb": 177.0
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 365.1
+      "size_kb": 187.5
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "2048x1365",
+      "original_size": "3824x5735",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 162.5
+      "size_kb": 99.0
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 256.3
+      "size_kb": 156.5
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 246.4
+      "size_kb": 152.4
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 272.8
+      "size_kb": 150.1
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 74.2
+      "size_kb": 151.4
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "4000x3000",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 233.5
+      "size_kb": 126.8
     }
   ],
-  "instagram_caption": "✨ غرفة فسيحة بغرفة نوم واحدة مطلة على المدينة\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • 3 أسرّة • حمام واحد • حتى 3 ضيوف • 50 م²\n💰 ابتداءً من $66 لليلة\n\nاستمتع بإقامة فاخرة في قلب إسطنبول فهذا هو مكانك! شقة مريحة وفاخرة، مضاءة بشكل طبيعي، مع إطلالة رائعة من غرفة النوم. تعد الشقة مكانًا مثاليًا للأزواج أو لعائلة صغيرة مكونة من 3 أفراد وتقع على بعد مسافة قصيرة سيرًا على الأقدام من 212 أوتليت مول!\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ غرفة فسيحة بغرفة نوم واحدة مطلة على المدينة\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • 3 أسرّة • حمام واحد • حتى 3 ضيوف • 50 م²\n💰 ابتداءً من $66 لليلة\n\nاستمتع بإقامة فاخرة في قلب إسطنبول فهذا هو مكانك! شقة مريحة وفاخرة، مضاءة بشكل طبيعي، مع إطلالة رائعة من غرفة النوم. تعد الشقة مكانًا مثاليًا للأزواج أو لعائلة صغيرة مكونة من 3 أفراد وتقع على بعد مسافة قصيرة سيرًا على الأقدام من 212 أوتليت مول!\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2026-12-30T15:19:11.466705+00:00",
-  "published_at": "2026-12-30T15:21:19.282745+00:00",
+  "instagram_caption": "✨ شقة مفروشة للإيجار في باشاك شهير\n📍 باشاك شهير، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 3 أسرّة • حمام واحد • حتى 5 ضيوف • 90 م²\n💰 ابتداءً من $2,760 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باشاك_شهير #باشاك_شهير_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة مفروشة للإيجار في باشاك شهير\n📍 باشاك شهير، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 3 أسرّة • حمام واحد • حتى 5 ضيوف • 90 م²\n💰 ابتداءً من $2,760 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باشاك_شهير #باشاك_شهير_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "prepared_at": "2026-12-30T19:51:01.780197+00:00",
+  "published_at": "2026-12-30T19:53:27.766237+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1071596009318649",
+      "id": "103749882768923_1071808452630738",
       "post_supports_client_mutation_id": true,
       "photo_count": 20
     },
     "instagram": {
-      "id": "18225069052346737",
+      "id": "18110396123653572",
       "photo_count": 20
     }
   }
