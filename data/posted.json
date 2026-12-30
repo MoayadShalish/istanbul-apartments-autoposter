@@ -245,5 +245,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243d5ab4427efeadd5a8cb": {
+    "title": "Cozy & stylish apartment 2 bedr 2bath",
+    "city": "Bakırköy",
+    "price": 2415,
+    "image_count": 20,
+    "last_posted_at": "2026-12-30T10:10:41.983478+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1071328369345413",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18116992595247694",
+        "photo_count": 20
+      }
+    }
   }
 }
