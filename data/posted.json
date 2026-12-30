@@ -264,5 +264,24 @@
         "photo_count": 20
       }
     }
+  },
+  "693437d1b719404a14806e36": {
+    "title": "Spacious 1BR with City View",
+    "city": "Bağcılar",
+    "price": 66,
+    "image_count": 20,
+    "last_posted_at": "2026-12-30T15:21:19.282745+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1071596009318649",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18225069052346737",
+        "photo_count": 20
+      }
+    }
   }
 }
