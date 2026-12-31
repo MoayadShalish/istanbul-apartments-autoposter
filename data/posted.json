@@ -302,5 +302,24 @@
         "photo_count": 20
       }
     }
+  },
+  "6ace1a50d089de6d3e5607be": {
+    "title": "Bright & Cozy Studio | Walk to Taksim",
+    "city": "Beyoğlu",
+    "price": 1276,
+    "image_count": 12,
+    "last_posted_at": "2026-12-31T06:46:54.011723+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1072224985922418",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 12
+      },
+      "instagram": {
+        "id": "18120451175175116",
+        "photo_count": 12
+      }
+    }
   }
 }
