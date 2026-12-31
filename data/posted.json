@@ -340,5 +340,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243d41b4427efeadd5a5dd": {
+    "title": "Peaceful & Private Escape: 1-Bdr Apt",
+    "city": "Bağcılar",
+    "price": 66,
+    "image_count": 20,
+    "last_posted_at": "2026-12-31T15:22:36.825045+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1072652932546290",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "17914529595419392",
+        "photo_count": 20
+      }
+    }
   }
 }
