@@ -1,14 +1,14 @@
 {
-  "id": "6ace1a50d089de6d3e5607be",
-  "title": "Bright & Cozy Studio | Walk to Taksim",
-  "city": "Beyoğlu",
+  "id": "6aa5249f49050c5f219a63ff",
+  "title": "Relax Unwind: Inviting 1BR Apt, Cozy Interiors",
+  "city": "Küçükçekmece",
   "model_type": "long_term",
-  "source_price": 1110,
-  "price": 1276,
+  "source_price": 1500,
+  "price": 1725,
   "currency": "USD",
   "price_period": "month",
   "aspect_ratio": "1:1",
-  "image_count": 12,
+  "image_count": 20,
   "images": [
     {
       "index": 1,
@@ -17,7 +17,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 196.8
+      "size_kb": 234.3
     },
     {
       "index": 2,
@@ -26,7 +26,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 178.0
+      "size_kb": 245.2
     },
     {
       "index": 3,
@@ -35,7 +35,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 194.4
+      "size_kb": 247.8
     },
     {
       "index": 4,
@@ -44,7 +44,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 172.2
+      "size_kb": 241.3
     },
     {
       "index": 5,
@@ -53,7 +53,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 182.8
+      "size_kb": 201.3
     },
     {
       "index": 6,
@@ -62,7 +62,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 162.9
+      "size_kb": 188.9
     },
     {
       "index": 7,
@@ -71,7 +71,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 191.0
+      "size_kb": 220.8
     },
     {
       "index": 8,
@@ -80,7 +80,7 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 161.7
+      "size_kb": 160.5
     },
     {
       "index": 9,
@@ -89,49 +89,121 @@
       "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 158.5
+      "size_kb": 184.8
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "2048x1152",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 207.5
+      "size_kb": 223.5
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "1500x2000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 287.7
+      "size_kb": 143.6
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "1600x1100",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 110.5
+      "size_kb": 125.1
+    },
+    {
+      "index": 13,
+      "filename": "13.jpg",
+      "path": "media/current/13.jpg",
+      "original_size": "2048x1365",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 114.9
+    },
+    {
+      "index": 14,
+      "filename": "14.jpg",
+      "path": "media/current/14.jpg",
+      "original_size": "2048x1365",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 161.9
+    },
+    {
+      "index": 15,
+      "filename": "15.jpg",
+      "path": "media/current/15.jpg",
+      "original_size": "2048x1365",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 199.5
+    },
+    {
+      "index": 16,
+      "filename": "16.jpg",
+      "path": "media/current/16.jpg",
+      "original_size": "2048x1365",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 232.0
+    },
+    {
+      "index": 17,
+      "filename": "17.jpg",
+      "path": "media/current/17.jpg",
+      "original_size": "1745x901",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 301.0
+    },
+    {
+      "index": 18,
+      "filename": "18.jpg",
+      "path": "media/current/18.jpg",
+      "original_size": "1110x1417",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 387.0
+    },
+    {
+      "index": 19,
+      "filename": "19.jpg",
+      "path": "media/current/19.jpg",
+      "original_size": "1622x970",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 299.4
+    },
+    {
+      "index": 20,
+      "filename": "20.jpg",
+      "path": "media/current/20.jpg",
+      "original_size": "1415x1112",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 268.7
     }
   ],
-  "instagram_caption": "✨ شقة مفروشة للإيجار في بيوغلو\n📍 بيوغلو، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 40 م²\n💰 ابتداءً من $1,276 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "facebook_caption": "✨ شقة مفروشة للإيجار في بيوغلو\n📍 بيوغلو، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 40 م²\n💰 ابتداءً من $1,276 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #بيوغلو #بيوغلو_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "prepared_at": "2026-12-31T06:44:56.053178+00:00",
-  "published_at": "2026-12-31T06:46:54.011723+00:00",
+  "instagram_caption": "✨ استمتع بالاسترخاء: شقة جذابة بغرفة نوم واحدة، تصميمات داخلية مريحة\n📍 كوتشوك شكمجة، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 50 م²\n💰 ابتداءً من $1,725 شهرياً\n\nالحد الأدنى للإقامة: 101 ليلة. يتم تضمين جميع فواتير الخدمات العامة، دون أي رسوم مرافق إضافية. لا يوجد إيداع ضمان مطلوب.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #كوتشوك_شكمجة #كوتشوك_شكمجة_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "facebook_caption": "✨ استمتع بالاسترخاء: شقة جذابة بغرفة نوم واحدة، تصميمات داخلية مريحة\n📍 كوتشوك شكمجة، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 50 م²\n💰 ابتداءً من $1,725 شهرياً\n\nالحد الأدنى للإقامة: 101 ليلة. يتم تضمين جميع فواتير الخدمات العامة، دون أي رسوم مرافق إضافية. لا يوجد إيداع ضمان مطلوب.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #كوتشوك_شكمجة #كوتشوك_شكمجة_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "prepared_at": "2026-12-31T10:07:48.749318+00:00",
+  "published_at": "2026-12-31T10:10:02.976939+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1072224985922418",
+      "id": "103749882768923_1072370692574514",
       "post_supports_client_mutation_id": true,
-      "photo_count": 12
+      "photo_count": 20
     },
     "instagram": {
-      "id": "18120451175175116",
-      "photo_count": 12
+      "id": "17937750339423955",
+      "photo_count": 20
     }
   }
 }
