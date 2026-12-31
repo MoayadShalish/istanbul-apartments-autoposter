@@ -359,5 +359,24 @@
         "photo_count": 20
       }
     }
+  },
+  "6acf796dbebbd3965b9760d9": {
+    "title": "Bright & Modern 1 Bedroom | Walk to Taksim",
+    "city": "Beyoğlu",
+    "price": 90,
+    "image_count": 20,
+    "last_posted_at": "2026-12-31T19:53:48.218796+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1072932092518374",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18412670368205755",
+        "photo_count": 20
+      }
+    }
   }
 }
