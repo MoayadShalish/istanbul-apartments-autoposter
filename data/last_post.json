@@ -1,209 +1,173 @@
 {
-  "id": "69243d75b4427efeadd5ac2e",
-  "title": "شقة أنيقة وعصرية - 3 غرف نوم - حمامان - مسبح وصالة رياضية",
+  "id": "69243d4db4427efeadd5a754",
+  "title": "Stylish City Getaway - Immerse Yourself in Luxury",
   "city": "Bağcılar",
   "model_type": "short_term",
-  "source_price": 107,
-  "price": 123,
+  "source_price": 50,
+  "price": 60,
   "currency": "USD",
   "price_period": "night",
   "aspect_ratio": "1:1",
-  "image_count": 20,
+  "image_count": 16,
   "images": [
     {
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "5928x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 245.6
+      "size_kb": 149.6
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 255.8
+      "size_kb": 165.1
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "6176x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 249.7
+      "size_kb": 105.0
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 220.0
+      "size_kb": 122.4
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 168.3
+      "size_kb": 197.1
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 211.0
+      "size_kb": 112.1
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 204.4
+      "size_kb": 117.4
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 193.1
+      "size_kb": 113.1
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 207.4
+      "size_kb": 125.7
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 153.4
+      "size_kb": 300.7
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 221.1
+      "size_kb": 233.9
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 252.7
+      "size_kb": 91.7
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 162.9
+      "size_kb": 168.9
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "5809x3873",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 203.8
+      "size_kb": 207.7
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "5381x3588",
+      "original_size": "1440x960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 184.9
+      "size_kb": 100.5
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1600x720",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 143.1
-    },
-    {
-      "index": 17,
-      "filename": "17.jpg",
-      "path": "media/current/17.jpg",
-      "original_size": "6000x4000",
-      "final_size": "1080x1080",
-      "aspect_ratio": "1:1",
-      "size_kb": 172.6
-    },
-    {
-      "index": 18,
-      "filename": "18.jpg",
-      "path": "media/current/18.jpg",
-      "original_size": "4000x6000",
-      "final_size": "1080x1080",
-      "aspect_ratio": "1:1",
-      "size_kb": 190.7
-    },
-    {
-      "index": 19,
-      "filename": "19.jpg",
-      "path": "media/current/19.jpg",
-      "original_size": "6000x4000",
-      "final_size": "1080x1080",
-      "aspect_ratio": "1:1",
-      "size_kb": 214.5
-    },
-    {
-      "index": 20,
-      "filename": "20.jpg",
-      "path": "media/current/20.jpg",
-      "original_size": "6000x4000",
-      "final_size": "1080x1080",
-      "aspect_ratio": "1:1",
-      "size_kb": 163.0
+      "size_kb": 279.3
     }
   ],
-  "instagram_caption": "✨ شقة أنيقة وعصرية - 3 غرف نوم - حمامان - مسبح وصالة رياضية\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ 3 غرف نوم • 6 أسرّة • حمامان • حتى 8 ضيوف • 120 م²\n💰 ابتداءً من $123 لليلة\n\nشقة أنيقة وعصرية: 3 غرف نوم، حمامان، مسبح ونادٍ رياضي\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ شقة أنيقة وعصرية - 3 غرف نوم - حمامان - مسبح وصالة رياضية\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ 3 غرف نوم • 6 أسرّة • حمامان • حتى 8 ضيوف • 120 م²\n💰 ابتداءً من $123 لليلة\n\nشقة أنيقة وعصرية: 3 غرف نوم، حمامان، مسبح ونادٍ رياضي\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2027-01-01T10:08:54.179473+00:00",
-  "published_at": "2027-01-01T10:12:38.860014+00:00",
+  "instagram_caption": "✨ ملاذ أنيق في المدينة - انغمس في الرفاهية\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $60 لليلة\n\nأفضل مكان للإقامة مع عائلتك. شقة أنيقة وحديثة وجديدة مفروشة بالكامل. في الطابق الأول مع شرفة وإطلالة جميلة على حديقة مريحة مليئة بالمساحات الخضراء. يمكنك الوصول إلى جميع مرافق المبنى من حديقة وصالة ألعاب رياضية وحمام سباحة وغير ذلك الكثير!\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ ملاذ أنيق في المدينة - انغمس في الرفاهية\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $60 لليلة\n\nأفضل مكان للإقامة مع عائلتك. شقة أنيقة وحديثة وجديدة مفروشة بالكامل. في الطابق الأول مع شرفة وإطلالة جميلة على حديقة مريحة مليئة بالمساحات الخضراء. يمكنك الوصول إلى جميع مرافق المبنى من حديقة وصالة ألعاب رياضية وحمام سباحة وغير ذلك الكثير!\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2027-01-01T15:05:00.868160+00:00",
+  "published_at": "2027-01-01T15:07:03.954555+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1073616755783241",
+      "id": "103749882768923_1073860735758843",
       "post_supports_client_mutation_id": true,
-      "photo_count": 20
+      "photo_count": 16
     },
     "instagram": {
-      "id": "18104266793450480",
-      "photo_count": 20
+      "id": "18154068643574411",
+      "photo_count": 16
     }
   }
 }

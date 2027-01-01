@@ -416,5 +416,24 @@
         "photo_count": 20
       }
     }
+  },
+  "69243d4db4427efeadd5a754": {
+    "title": "Stylish City Getaway - Immerse Yourself in Luxury",
+    "city": "Bağcılar",
+    "price": 60,
+    "image_count": 16,
+    "last_posted_at": "2027-01-01T15:07:03.954555+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1073860735758843",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 16
+      },
+      "instagram": {
+        "id": "18154068643574411",
+        "photo_count": 16
+      }
+    }
   }
 }
