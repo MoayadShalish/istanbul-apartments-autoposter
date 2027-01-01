@@ -435,5 +435,24 @@
         "photo_count": 16
       }
     }
+  },
+  "69243d00b4427efeadd59ebb": {
+    "title": "Family 2bedr with balcony",
+    "city": "Başakşehir",
+    "price": 2760,
+    "image_count": 20,
+    "last_posted_at": "2027-01-01T15:22:24.771778+00:00",
+    "post_count": 1,
+    "last_results": {
+      "facebook": {
+        "id": "103749882768923_1073875005757416",
+        "post_supports_client_mutation_id": true,
+        "photo_count": 20
+      },
+      "instagram": {
+        "id": "18238930438323848",
+        "photo_count": 20
+      }
+    }
   }
 }
