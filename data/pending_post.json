@@ -1,12 +1,12 @@
 {
-  "id": "69243d00b4427efeadd59ebb",
-  "title": "Family 2bedr with balcony",
-  "city": "Başakşehir",
-  "model_type": "long_term",
-  "source_price": 2400,
-  "price": 2760,
+  "id": "69243cb2b4427efeadd59964",
+  "title": "28th Floor cozy Studio",
+  "city": "Kartal",
+  "model_type": "short_term",
+  "source_price": 35,
+  "price": 42,
   "currency": "USD",
-  "price_period": "month",
+  "price_period": "night",
   "aspect_ratio": "1:1",
   "image_count": 20,
   "images": [
@@ -17,7 +17,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 224.6
+      "size_kb": 119.3
     },
     {
       "index": 2,
@@ -26,16 +26,16 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 206.1
+      "size_kb": 146.9
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5892x3928",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 242.2
+      "size_kb": 289.4
     },
     {
       "index": 4,
@@ -44,7 +44,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 235.5
+      "size_kb": 133.8
     },
     {
       "index": 5,
@@ -53,16 +53,16 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 211.1
+      "size_kb": 99.7
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "6000x4000",
+      "original_size": "3873x5809",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 142.1
+      "size_kb": 229.2
     },
     {
       "index": 7,
@@ -71,7 +71,7 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 252.9
+      "size_kb": 213.4
     },
     {
       "index": 8,
@@ -80,118 +80,118 @@
       "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 218.3
+      "size_kb": 111.9
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "6000x4000",
+      "original_size": "5902x3934",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 123.0
+      "size_kb": 103.1
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "5702x3801",
+      "original_size": "509x682",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 147.7
+      "size_kb": 170.9
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1433x611",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 150.1
+      "size_kb": 154.4
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "6000x4000",
+      "original_size": "851x641",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 135.4
+      "size_kb": 180.3
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 109.1
+      "size_kb": 232.7
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 203.9
+      "size_kb": 263.2
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 209.4
+      "size_kb": 284.3
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "3000x2000",
+      "original_size": "1387x1041",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 158.2
+      "size_kb": 330.3
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "5778x3852",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 143.1
+      "size_kb": 233.4
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "3000x2000",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 154.1
+      "size_kb": 341.0
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "5801x3867",
+      "original_size": "1600x1200",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 155.6
+      "size_kb": 307.0
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "6000x4000",
+      "original_size": "1600x900",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 208.6
+      "size_kb": 108.4
     }
   ],
-  "instagram_caption": "✨ عائلية بغرفتي نوم مع شرفة\n📍 باشاك شهير، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمام واحد • حتى 5 ضيوف • 100 م²\n💰 ابتداءً من $2,760 شهرياً\n\nشقة عائلية بغرفتي نوم مع شرفة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باشاك_شهير #باشاك_شهير_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "facebook_caption": "✨ عائلية بغرفتي نوم مع شرفة\n📍 باشاك شهير، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمام واحد • حتى 5 ضيوف • 100 م²\n💰 ابتداءً من $2,760 شهرياً\n\nشقة عائلية بغرفتي نوم مع شرفة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باشاك_شهير #باشاك_شهير_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "prepared_at": "2027-01-01T15:19:26.590477+00:00"
+  "instagram_caption": "✨ شقة مفروشة للإيجار في كارتال\n📍 كارتال، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 30 م²\n💰 ابتداءً من $42 لليلة\n\nاستوديو مفروش في الطابق الثامن والعشرين لإقامة أطول في إسطنبول، مع إطلالة على البحر والمدينة. الحد الأدنى للإقامة: 101 ليلة. جميع فواتير الخدمات مشمولة، دون أي رسوم إضافية للخدمات. لا يلزم دفع وديعة تأمين.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #كارتال #كارتال_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة مفروشة للإيجار في كارتال\n📍 كارتال، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 30 م²\n💰 ابتداءً من $42 لليلة\n\nاستوديو مفروش في الطابق الثامن والعشرين لإقامة أطول في إسطنبول، مع إطلالة على البحر والمدينة. الحد الأدنى للإقامة: 101 ليلة. جميع فواتير الخدمات مشمولة، دون أي رسوم إضافية للخدمات. لا يلزم دفع وديعة تأمين.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #كارتال #كارتال_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2027-01-01T19:51:11.660231+00:00"
 }
