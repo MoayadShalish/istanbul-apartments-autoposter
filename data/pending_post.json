@@ -1,161 +1,197 @@
 {
-  "id": "69243d4db4427efeadd5a754",
-  "title": "Stylish City Getaway - Immerse Yourself in Luxury",
-  "city": "Bağcılar",
-  "model_type": "short_term",
-  "source_price": 50,
-  "price": 60,
+  "id": "69243d00b4427efeadd59ebb",
+  "title": "Family 2bedr with balcony",
+  "city": "Başakşehir",
+  "model_type": "long_term",
+  "source_price": 2400,
+  "price": 2760,
   "currency": "USD",
-  "price_period": "night",
+  "price_period": "month",
   "aspect_ratio": "1:1",
-  "image_count": 16,
+  "image_count": 20,
   "images": [
     {
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 149.6
+      "size_kb": 224.6
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 165.1
+      "size_kb": 206.1
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 105.0
+      "size_kb": 242.2
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 122.4
+      "size_kb": 235.5
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 197.1
+      "size_kb": 211.1
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 112.1
+      "size_kb": 142.1
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 117.4
+      "size_kb": 252.9
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 113.1
+      "size_kb": 218.3
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 125.7
+      "size_kb": 123.0
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "1440x960",
+      "original_size": "5702x3801",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 300.7
+      "size_kb": 147.7
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 233.9
+      "size_kb": 150.1
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 91.7
+      "size_kb": 135.4
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 168.9
+      "size_kb": 109.1
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 207.7
+      "size_kb": 203.9
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "1440x960",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 100.5
+      "size_kb": 209.4
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "1600x720",
+      "original_size": "3000x2000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 279.3
+      "size_kb": 158.2
+    },
+    {
+      "index": 17,
+      "filename": "17.jpg",
+      "path": "media/current/17.jpg",
+      "original_size": "5778x3852",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 143.1
+    },
+    {
+      "index": 18,
+      "filename": "18.jpg",
+      "path": "media/current/18.jpg",
+      "original_size": "3000x2000",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 154.1
+    },
+    {
+      "index": 19,
+      "filename": "19.jpg",
+      "path": "media/current/19.jpg",
+      "original_size": "5801x3867",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 155.6
+    },
+    {
+      "index": 20,
+      "filename": "20.jpg",
+      "path": "media/current/20.jpg",
+      "original_size": "6000x4000",
+      "final_size": "1080x1080",
+      "aspect_ratio": "1:1",
+      "size_kb": 208.6
     }
   ],
-  "instagram_caption": "✨ ملاذ أنيق في المدينة - انغمس في الرفاهية\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $60 لليلة\n\nأفضل مكان للإقامة مع عائلتك. شقة أنيقة وحديثة وجديدة مفروشة بالكامل. في الطابق الأول مع شرفة وإطلالة جميلة على حديقة مريحة مليئة بالمساحات الخضراء. يمكنك الوصول إلى جميع مرافق المبنى من حديقة وصالة ألعاب رياضية وحمام سباحة وغير ذلك الكثير!\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ ملاذ أنيق في المدينة - انغمس في الرفاهية\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $60 لليلة\n\nأفضل مكان للإقامة مع عائلتك. شقة أنيقة وحديثة وجديدة مفروشة بالكامل. في الطابق الأول مع شرفة وإطلالة جميلة على حديقة مريحة مليئة بالمساحات الخضراء. يمكنك الوصول إلى جميع مرافق المبنى من حديقة وصالة ألعاب رياضية وحمام سباحة وغير ذلك الكثير!\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2027-01-01T15:05:00.868160+00:00"
+  "instagram_caption": "✨ عائلية بغرفتي نوم مع شرفة\n📍 باشاك شهير، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمام واحد • حتى 5 ضيوف • 100 م²\n💰 ابتداءً من $2,760 شهرياً\n\nشقة عائلية بغرفتي نوم مع شرفة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باشاك_شهير #باشاك_شهير_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "facebook_caption": "✨ عائلية بغرفتي نوم مع شرفة\n📍 باشاك شهير، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمام واحد • حتى 5 ضيوف • 100 م²\n💰 ابتداءً من $2,760 شهرياً\n\nشقة عائلية بغرفتي نوم مع شرفة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باشاك_شهير #باشاك_شهير_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "prepared_at": "2027-01-01T15:19:26.590477+00:00"
 }
