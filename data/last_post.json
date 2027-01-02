@@ -1,12 +1,12 @@
 {
-  "id": "692859f80935e9aada48adad",
-  "title": "2-Bedroom Escape: Perfect for Families",
-  "city": "Avcılar",
-  "model_type": "long_term",
-  "source_price": 1650,
-  "price": 1897,
+  "id": "69243d2fb4427efeadd5a3d0",
+  "title": "Cozy Modern & Stylish 1BR apartment",
+  "city": "Bağcılar",
+  "model_type": "short_term",
+  "source_price": 55,
+  "price": 66,
   "currency": "USD",
-  "price_period": "month",
+  "price_period": "night",
   "aspect_ratio": "1:1",
   "image_count": 20,
   "images": [
@@ -14,195 +14,195 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5937x3958",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 206.2
+      "size_kb": 274.3
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 192.4
+      "size_kb": 151.9
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5958x3972",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 202.5
+      "size_kb": 283.2
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 144.4
+      "size_kb": 256.3
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5961x3974",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 134.2
+      "size_kb": 223.2
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 207.5
+      "size_kb": 229.9
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5940x3960",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 189.1
+      "size_kb": 257.6
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 180.9
+      "size_kb": 194.0
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5920x3947",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 193.9
+      "size_kb": 211.2
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5980x3987",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 203.2
+      "size_kb": 239.0
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 161.8
+      "size_kb": 194.1
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "1365x2048",
+      "original_size": "5964x3976",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 165.7
+      "size_kb": 201.8
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "2048x1365",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 237.9
+      "size_kb": 208.5
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5973x3982",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 146.2
+      "size_kb": 179.3
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "1365x2048",
+      "original_size": "4000x6000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 278.8
+      "size_kb": 197.3
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 179.5
+      "size_kb": 127.7
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5950x3967",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 180.7
+      "size_kb": 161.5
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "2048x1365",
+      "original_size": "5908x3939",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 173.6
+      "size_kb": 182.9
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "2048x1365",
+      "original_size": "6000x4000",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 258.2
+      "size_kb": 193.3
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "1365x2048",
+      "original_size": "5976x3984",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 292.5
+      "size_kb": 149.4
     }
   ],
-  "instagram_caption": "✨ شقة مفروشة للإيجار في أفجلار\n📍 أفجلار، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمامان • حتى 5 ضيوف • 150 م²\n💰 ابتداءً من $1,897 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #أفجلار #أفجلار_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "facebook_caption": "✨ شقة مفروشة للإيجار في أفجلار\n📍 أفجلار، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمامان • حتى 5 ضيوف • 150 م²\n💰 ابتداءً من $1,897 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #أفجلار #أفجلار_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
-  "prepared_at": "2027-01-02T06:44:57.041834+00:00",
-  "published_at": "2027-01-02T06:47:10.088224+00:00",
+  "instagram_caption": "✨ شقة مفروشة للإيجار في باغجلار\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $66 لليلة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة مفروشة للإيجار في باغجلار\n📍 باغجلار، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سريران • حمام واحد • حتى 3 ضيوف • 45 م²\n💰 ابتداءً من $66 لليلة\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #باغجلار #باغجلار_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
+  "prepared_at": "2027-01-02T10:08:46.248807+00:00",
+  "published_at": "2027-01-02T10:11:52.209925+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1074480162363567",
+      "id": "103749882768923_1074617619016488",
       "post_supports_client_mutation_id": true,
       "photo_count": 20
     },
     "instagram": {
-      "id": "18030135434716755",
+      "id": "18103000907441564",
       "photo_count": 20
     }
   }
