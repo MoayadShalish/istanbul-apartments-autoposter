@@ -1,12 +1,12 @@
 {
-  "id": "69243cb2b4427efeadd59964",
-  "title": "28th Floor cozy Studio",
-  "city": "Kartal",
-  "model_type": "short_term",
-  "source_price": 35,
-  "price": 42,
+  "id": "692859f80935e9aada48adad",
+  "title": "2-Bedroom Escape: Perfect for Families",
+  "city": "Avcılar",
+  "model_type": "long_term",
+  "source_price": 1650,
+  "price": 1897,
   "currency": "USD",
-  "price_period": "night",
+  "price_period": "month",
   "aspect_ratio": "1:1",
   "image_count": 20,
   "images": [
@@ -14,195 +14,195 @@
       "index": 1,
       "filename": "01.jpg",
       "path": "media/current/01.jpg",
-      "original_size": "6000x4000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 119.3
+      "size_kb": 206.2
     },
     {
       "index": 2,
       "filename": "02.jpg",
       "path": "media/current/02.jpg",
-      "original_size": "6000x4000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 146.9
+      "size_kb": 192.4
     },
     {
       "index": 3,
       "filename": "03.jpg",
       "path": "media/current/03.jpg",
-      "original_size": "5892x3928",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 289.4
+      "size_kb": 202.5
     },
     {
       "index": 4,
       "filename": "04.jpg",
       "path": "media/current/04.jpg",
-      "original_size": "6000x4000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 133.8
+      "size_kb": 144.4
     },
     {
       "index": 5,
       "filename": "05.jpg",
       "path": "media/current/05.jpg",
-      "original_size": "6000x4000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 99.7
+      "size_kb": 134.2
     },
     {
       "index": 6,
       "filename": "06.jpg",
       "path": "media/current/06.jpg",
-      "original_size": "3873x5809",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 229.2
+      "size_kb": 207.5
     },
     {
       "index": 7,
       "filename": "07.jpg",
       "path": "media/current/07.jpg",
-      "original_size": "6000x4000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 213.4
+      "size_kb": 189.1
     },
     {
       "index": 8,
       "filename": "08.jpg",
       "path": "media/current/08.jpg",
-      "original_size": "6000x4000",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 111.9
+      "size_kb": 180.9
     },
     {
       "index": 9,
       "filename": "09.jpg",
       "path": "media/current/09.jpg",
-      "original_size": "5902x3934",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 103.1
+      "size_kb": 193.9
     },
     {
       "index": 10,
       "filename": "10.jpg",
       "path": "media/current/10.jpg",
-      "original_size": "509x682",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 170.9
+      "size_kb": 203.2
     },
     {
       "index": 11,
       "filename": "11.jpg",
       "path": "media/current/11.jpg",
-      "original_size": "1433x611",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 154.4
+      "size_kb": 161.8
     },
     {
       "index": 12,
       "filename": "12.jpg",
       "path": "media/current/12.jpg",
-      "original_size": "851x641",
+      "original_size": "1365x2048",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 180.3
+      "size_kb": 165.7
     },
     {
       "index": 13,
       "filename": "13.jpg",
       "path": "media/current/13.jpg",
-      "original_size": "1600x1200",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 232.7
+      "size_kb": 237.9
     },
     {
       "index": 14,
       "filename": "14.jpg",
       "path": "media/current/14.jpg",
-      "original_size": "1600x1200",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 263.2
+      "size_kb": 146.2
     },
     {
       "index": 15,
       "filename": "15.jpg",
       "path": "media/current/15.jpg",
-      "original_size": "1600x1200",
+      "original_size": "1365x2048",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 284.3
+      "size_kb": 278.8
     },
     {
       "index": 16,
       "filename": "16.jpg",
       "path": "media/current/16.jpg",
-      "original_size": "1387x1041",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 330.3
+      "size_kb": 179.5
     },
     {
       "index": 17,
       "filename": "17.jpg",
       "path": "media/current/17.jpg",
-      "original_size": "1600x1200",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 233.4
+      "size_kb": 180.7
     },
     {
       "index": 18,
       "filename": "18.jpg",
       "path": "media/current/18.jpg",
-      "original_size": "1600x1200",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 341.0
+      "size_kb": 173.6
     },
     {
       "index": 19,
       "filename": "19.jpg",
       "path": "media/current/19.jpg",
-      "original_size": "1600x1200",
+      "original_size": "2048x1365",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 307.0
+      "size_kb": 258.2
     },
     {
       "index": 20,
       "filename": "20.jpg",
       "path": "media/current/20.jpg",
-      "original_size": "1600x900",
+      "original_size": "1365x2048",
       "final_size": "1080x1080",
       "aspect_ratio": "1:1",
-      "size_kb": 108.4
+      "size_kb": 292.5
     }
   ],
-  "instagram_caption": "✨ شقة مفروشة للإيجار في كارتال\n📍 كارتال، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 30 م²\n💰 ابتداءً من $42 لليلة\n\nاستوديو مفروش في الطابق الثامن والعشرين لإقامة أطول في إسطنبول، مع إطلالة على البحر والمدينة. الحد الأدنى للإقامة: 101 ليلة. جميع فواتير الخدمات مشمولة، دون أي رسوم إضافية للخدمات. لا يلزم دفع وديعة تأمين.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #كارتال #كارتال_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "facebook_caption": "✨ شقة مفروشة للإيجار في كارتال\n📍 كارتال، إسطنبول • إقامة يومية وشهرية\n🛏️ غرفة نوم واحدة • سرير واحد • حمام واحد • حتى 2 ضيوف • 30 م²\n💰 ابتداءً من $42 لليلة\n\nاستوديو مفروش في الطابق الثامن والعشرين لإقامة أطول في إسطنبول، مع إطلالة على البحر والمدينة. الحد الأدنى للإقامة: 101 ليلة. جميع فواتير الخدمات مشمولة، دون أي رسوم إضافية للخدمات. لا يلزم دفع وديعة تأمين.\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #كارتال #كارتال_اسطنبول #السياحة_في_اسطنبول #ايجار_يومي_اسطنبول #سياحة_تركيا #اسطنبول #تركيا",
-  "prepared_at": "2027-01-01T19:51:11.660231+00:00",
-  "published_at": "2027-01-01T19:54:33.025234+00:00",
+  "instagram_caption": "✨ شقة مفروشة للإيجار في أفجلار\n📍 أفجلار، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمامان • حتى 5 ضيوف • 150 م²\n💰 ابتداءً من $1,897 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #أفجلار #أفجلار_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "facebook_caption": "✨ شقة مفروشة للإيجار في أفجلار\n📍 أفجلار، إسطنبول • إيجار شهري وسنوي مفروش\n🛏️ غرفتا نوم • 4 أسرّة • حمامان • حتى 5 ضيوف • 150 م²\n💰 ابتداءً من $1,897 شهرياً\n\n📩 تواصل معنا عبر الرسائل الخاصة لمعرفة التوفر والتفاصيل والحجز!\n\n#شقق_اسطنبول #شقق_مفروشة_اسطنبول #شقق_للايجار_في_اسطنبول #عقارات_اسطنبول #أفجلار #أفجلار_اسطنبول #ايجار_شهري_اسطنبول #ايجار_سنوي_اسطنبول #السكن_في_اسطنبول #اسطنبول #تركيا",
+  "prepared_at": "2027-01-02T06:44:57.041834+00:00",
+  "published_at": "2027-01-02T06:47:10.088224+00:00",
   "results": {
     "facebook": {
-      "id": "103749882768923_1074086819069568",
+      "id": "103749882768923_1074480162363567",
       "post_supports_client_mutation_id": true,
       "photo_count": 20
     },
     "instagram": {
-      "id": "18178685251418058",
+      "id": "18030135434716755",
       "photo_count": 20
     }
   }
